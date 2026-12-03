@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image Tray</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Image Tray</h1>
+        <p>Drop image files here, then drag a row onto the page.</p>
+      </div>
+      <button id="add" type="button">Add images</button>
+    </header>
+
+    <div id="permission" class="notice" hidden>
+      <p id="permission-text">Edge needs permission to read a saved image.</p>
+      <button id="allow" type="button">Allow access</button>
+    </div>
+
+    <p id="toast" class="toast" role="status" hidden></p>
+
+    <ul id="list" aria-label="Saved images"></ul>
+    <p id="empty" class="empty">
+      No images yet. Drop image files here, or use Add images. They stay on your disk.
+    </p>
+
+    <footer>
+      <p>
+        Drop a row on the upload area. The page shows “Drop to upload” while you drag. A small
+        preview is kept in Edge. The full image stays on disk until you drop it.
+      </p>
+    </footer>
+
+    <div id="ghost" class="drag-ghost" aria-hidden="true"></div>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>
